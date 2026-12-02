@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!-- Created with iSpring --><!-- 964 604 --><!--version 11.23.11.33007 --><!--type html --><!--mainFolder ./ --><!--content book -->
+<!--
+Copyright 2012 Mozilla Foundation
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Adobe CMap resources are covered by their own copyright but the same license:
+
+    Copyright 1990-2015 Adobe Systems Incorporated.
+
+See https://github.com/adobe-type-tools/cmap-resources
+-->
+<html>
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+	<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+	<meta name="format-detection" content="telephone=no"/>
+	<meta name="apple-mobile-web-app-capable" content="yes"/>
+	<meta name="apple-mobile-web-app-status-bar-style" content="black"/>
+	<meta name="msapplication-tap-highlight" content="no"/>
+	<title>Памятка к Уроку 2</title>
+	<link rel="stylesheet" href="data/css/viewer.css"/>
+	<script src="data/js/browsersupport.js"></script>
+	<script src="data/js/viewer.js"></script>
+	
+	
+	<script>
+		var book = "eNp9VVFP40YQ/iuWpXsLESEEHN42tgELY0e2wxVVJ8vH+WiklCDbVcUBEiFV0SlXkE6VKlXqnU6V+tIXEwiEhOSk+wW7f6G/pDO7DklP0Jdsdnf2m5lvvhkfykk9aYTyikw/0pTeswt2Sgc0lehAon+yEzqmA9aWFuScvB/shm79TRjLK98eyjH8gz+lcilfLpTLSk5ZXMgryoucHAV7u3hVyBVfHMM+DhoJ4GvLSkUrri6Wl5cWFtXSslIulJbLZXV+kcwXlIICHr4LYrO5EzS2wiiuN/fklST6IeTH1SCOf2xGr+SV10EjhrN6QYH7Q1nXfOJu+FXius9tR/M1g5j2mm9YW8Q0tOm5SSq6iVn+QXu0S3uQ2Yh16J1EP9OUpzlk7/ISkDCmn/n+krXpHZDRk8D6LSxwmtLbPMT5hNMHH+/RA72mffF8xoMEp0N2IdEx0sxOWAfWPhywX+DPGOMZ0BHt0yvaX3naU9Ukqr5um5ruZJWbOBBvVGKpIpQPAHsPwYxoKq5Mm8ArvhjWTMy/QXJXEFCb3mL9/zn5S9jbG3ALPzm5WvGJququa1QM0/C2fdXRiQcmzw1vHSE+QQi3kGAK3sYSa2HmY/A+Zm/ZO3aOufdwK/hnLUizL9Xd/ai+t/sofs1xdMuD7Nf0B1pZCxmT0AUmxk4kJBlFikUCAtGAlwpoZD+zzmPIa7Zn+5b+jSfYQzX0eLE5cAoYdIgVBNBzCB5+v4ZtPwlbdfStJ2C5shC2w6H/F1jT/Iptb2wSZ8Nf10lW6V9RmGDb5fGhUEBft3AwgIMUCIZ2fQTAy1J9D3WhXR7EPYrujHM34grECOkNcJqpFgP+8jfXxQQcSP4yzIln2CCdSYV7XMWnoO9pMR5NLp8Ft2ZPlYd+MYVrcTcJ2vU9Upko8yEC2hdWGtl2pxDXdJQhr9s1Z3rBzrLjTcOqefrMC0jz4c2mbXnr4srFRxcQUjd/xH7CUZE/AltoL1hTrJ/Y07sjSOgcIMQ65NddegXPWkgp7HFynsIKSmUXsKL6B5lLy/btmmcalp7NJHYKMwG6fjhbXHYhrDPTCSEfvrajPWGHjTJN8dMs9VDMZ/zaqm1WdOeZeODoKjSYuY1q0TXM/VSMESB6nNVZWNYsskUMwDZ1v0IsC0bIRFQfcfZA1tjo4HFmgoHW+EjAnr/BUKX/4rckPigv55AzQBFzOc0/7dLwTM7Y75mLVOLzug1NMYSDAR8uqWi2S4C+FQq9RvIB+gYFJIHpGGccD2TEaR+L3pxJg89LiGJbdz3dAblNie2yMxGofAxfxaiZhDvJatT8Xm3uH+Aom3yjXsMmjHC84fdvfqlSKC6UlDldKa7OlcpaYU6dL5G5+dKqtlTQSkWdFMFlPebzsNoIDoy9JNyNgoR/CjPMKIyTZhS6SZCEk+9juBe8bIRkZyeM4/rLeqOeHGw2X4XZm+N/AZt/2UY=";
+
+		document.addEventListener("DOMContentLoaded", function() {
+			PdfViewer.checkMobileIntegration(book);
+
+			var viewerInitCallback = function(viewer) {
+				
+			};
+
+			var startupApplication = function(initViewerState) {
+				var fileOpenParams = {"type":"fileName","filePath":"data\/book.pdf"};
+				PdfViewer.open(fileOpenParams, document.body, book, viewerInitCallback, initViewerState);
+			};
+
+			(function(startupFunc) {
+				if (startupFunc)
+				{
+					startupFunc(startupApplication);
+				}
+				else
+				{
+					startupApplication();
+				}
+			})();
+		});
+	</script>
+</head>
+<body></body>
+</html>
